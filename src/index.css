@@ -1,0 +1,29 @@
+.btn {
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Login style */
+.btn.login {
+  background-color: #4caf50;
+  color: white;
+}
+
+.btn.login:hover {
+  background-color: #45a049;
+}
+
+/* Logout style */
+.btn.logout {
+  background-color: #f44336;
+  color: white;
+}
+
+.btn.logout:hover {
+  background-color: #d32f2f;
+}
